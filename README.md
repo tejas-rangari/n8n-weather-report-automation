@@ -26,6 +26,10 @@ Schedule Trigger → OpenWeatherMap → Gmail
 3. Configure Gmail credentials.
 4. Activate the workflow.
 
+ ## Workflow Screenshot
+<img width="1568" height="411" alt="Screenshot 2026-05-30 101102" src="https://github.com/user-attachments/assets/165c17bc-54f2-4cff-a4e2-eddd4aeb7fd4" />
+
+
 ## Author
 
 Tejas Rangari
